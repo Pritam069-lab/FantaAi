@@ -3,3 +3,4 @@ spacy
 gunicorn
 flask-cors 
 flask-cors 
+flask-cors 
